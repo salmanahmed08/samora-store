@@ -20,8 +20,8 @@ export const DEFAULT_WHATSAPP_SETTINGS: WhatsAppSettings = {
   whatsappMode: "simulator",
   whatsappPhoneNumberId: "",
   whatsappAccessToken: "",
-  whatsappWebhookVerifyToken: "samora_whatsapp_webhook_2026",
-  whatsappOwnerAlertPhone: "03344826415",
+  whatsappWebhookVerifyToken: "",
+  whatsappOwnerAlertPhone: "",
   whatsappTemplateAdminAlert:
     "NEW SAMORA ORDER #{orderNumber} | Customer: {customerName} ({phone}) | City: {city} | Address: {address} | Items: {items} | Total: PKR {totalPKR} (COD) | Quiz Status: Awaiting Customer Confirmation.",
   whatsappTemplateQuizGreeting:
